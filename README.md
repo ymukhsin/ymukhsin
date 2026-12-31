@@ -7,7 +7,7 @@
 <a href="https://yodlapro.uz"><img src="https://img.shields.io/badge/yodlapro.uz-live-4f46e5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Yodla — live site" /></a>
 <a href="https://t.me/ymukhsinjon"><img src="https://img.shields.io/badge/Telegram-@ymukhsinjon-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
 <a href="https://www.linkedin.com/in/ymukhsinjon"><img src="https://img.shields.io/badge/LinkedIn-ymukhsinjon-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:ymukhsinjon@gmail.com"><img src="https://img.shields.io/badge/Email-ymukhsinjon@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="mailto:ymukhsinjon@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
